@@ -5,5 +5,5 @@
     <path d="M9 12h10v4a4 4 0 0 1-4 4h-2a4 4 0 0 1-4-4zM19 13h2a1.8 1.8 0 0 1 0 3.6h-2M8 22h13"/>
   </g>
   <path fill="#f7afab" d="M14 10.8 11.3 8a1.6 1.6 0 0 1 2.7-1.7A1.6 1.6 0 0 1 16.7 8z"/>
-  <text x="30" y="18" fill="#fff2dd" font-family="Verdana, sans-serif" font-size="12" font-weight="bold">Send me coffee</text>
+  <text x="30" y="18" fill="#fff2dd" font-family="Verdana, sans-serif" font-size="12" font-weight="bold" textLength="88" lengthAdjust="spacingAndGlyphs">Send me coffee</text>
 </svg>
